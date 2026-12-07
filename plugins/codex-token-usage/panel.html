@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Token 用量</title>
+<style>__PANEL_STYLE__</style>
+</head>
+<body>
+<main class="shell">
+  <header class="header">
+    <h1 id="heading">Token 用量</h1>
+    <nav id="actions" class="actions" hidden>
+      <button type="button" class="control" id="switch"></button>
+      <button type="button" class="control" id="show-trends"></button>
+      <button type="button" class="control" id="choose"></button>
+      <button type="button" class="control" id="show-appearance" aria-controls="quick-appearance" aria-expanded="false" hidden></button>
+      <button type="button" class="control icon-button" id="refresh">↻</button>
+    </nav>
+  </header>
+  <section id="quick-appearance" class="card quick-appearance" hidden></section>
+  <p class="notice" id="status" role="status" aria-live="polite">正在读取…</p>
+  <div id="binding" hidden></div>
+  <div id="trend-tools" class="trend-tools" hidden>
+    <div class="trend-ranges">
+      <button type="button" class="control" id="range-7"></button>
+      <button type="button" class="control" id="range-30"></button>
+    </div>
+    <select id="trend-model" class="control"></select>
+  </div>
+  <div id="top"></div>
+  <section id="listing" hidden>
+    <div class="toolbar">
+      <h2 id="listing-title"></h2>
+      <div class="filters">
+        <input type="search" id="search" class="control" maxlength="100">
+        <select id="order" class="control"></select>
+        <select id="group" class="control"></select>
+      </div>
+    </div>
+    <div id="list"></div>
+  </section>
+</main>
+<script type="application/json" id="config">__PANEL_CONFIG__</script>
+<script>__PANEL_TRENDS__</script>
+<script>__PANEL_APPEARANCE__</script>
+<script>__PANEL_CLIENT__</script>
+</body>
+</html>

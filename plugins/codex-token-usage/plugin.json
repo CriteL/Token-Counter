@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-token-usage",
+  "version": "2.0.0",
+  "description": "查看本地 Codex 的 Token 用量，按模型浏览 7 天或 30 天趋势，追溯到对话和轮次。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Token 用量",
+        "shortDescription": "实时查看 Codex Token 用量",
+        "category": "Productivity"
+      }
+    }
+  }
+}
