@@ -53,3 +53,7 @@ powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\install.ps1
 - [Android 只读接入](docs/android.md)
 - [源码、测试与打包](docs/development.md)
 - [更新日志](CHANGELOG.md)
+
+## 特别鸣谢
+
+感谢@Shadows204的提及，同时为其优秀的工作表示欣慰与十足的感谢！
